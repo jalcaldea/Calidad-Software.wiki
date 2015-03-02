@@ -50,4 +50,8 @@ En el apartado DATABASE debe quedar:
 
 2. Descarga el plugin de Sonar para Maven en https://github.com/SonarCommunity/sonar-maven-report
 3. Extrae el proyecto descargado en la carpeta target del proyecto de Space Invaders
+4. Ejecuta los siguientes comandos en la carpeta principal del proyecto:
+
+    `mvn clean install ; mvn sonar:sonar`
+
 4. Ejecuta mvn site, y podrás ver el informe de Sonar junto a los informes de los otros plugins
