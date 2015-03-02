@@ -1,3 +1,5 @@
+
+***
 # Instalación de Sonar
 
 ## Pasos para crear la base de datos de Sonar:
@@ -29,6 +31,7 @@ En el apartado DATABASE debe quedar:
 
 1. Añade las siguientes líneas en el archivo /etc/maven/settings.xml, entre las etiquetas _settings_:
 
+```xml
     <profile>
         <id>sonar</id>
         <activation>
@@ -47,6 +50,7 @@ En el apartado DATABASE debe quedar:
             </sonar.host.url>
         </properties>
     </profile>
+```
 
 2. Descarga el plugin de Sonar para Maven en https://github.com/SonarCommunity/sonar-maven-report
 3. Extrae el proyecto descargado en la carpeta target del proyecto de Space Invaders
